@@ -1,0 +1,5 @@
+{
+  "_readme": "Layout values for OSE internal test builds. Numbers only. Empty = the app uses the layout it was built with.",
+  "_scoping": "A key may be narrowed: ios.* / android.*, compact.* / medium.* / expanded.* (window width: under 600 / 600-840 / over 840), port.* / land.*. Most specific wins, e.g. ios.expanded.land.pane.strip.h",
+  "_example": { "pane.strip.h": 56, "land.pane.col.w": 80 }
+}
