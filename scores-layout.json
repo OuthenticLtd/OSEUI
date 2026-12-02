@@ -45,5 +45,29 @@
     "rd.bar.h": "dp - the reader's tool bar / right rail. Default 48.",
     "rd.phoneW": "dp - below this smallest-side width the reader drops the title while annotating. Default 600."
   },
-  "_not_tunable": "System insets (the notch, the navigation bar) are NOT keys. They are what the hardware says is unusable. The GAP between the content and the bar is an ordinary number and can be tuned; the inset itself cannot."
+  "_not_tunable": "System insets (the notch, the navigation bar) are NOT keys. They are what the hardware says is unusable. The GAP between the content and the bar is an ordinary number and can be tuned; the inset itself cannot.",
+  "_keys_edges": {
+    "inset.top.add": "dp added to the gap the phone reserves at the TOP (notch / status bar). Default 0.",
+    "inset.top.fixed": "dp REPLACING it outright — ignore the phone and use this. Negative = unset.",
+    "inset.bottom.add / .fixed": "the same for the BOTTOM (navigation bar / home bar).",
+    "inset.left.add / .fixed, inset.right.add / .fixed": "the same for the two sides.",
+    "inset.side.add / .fixed": "the mirrored gutters either side of a punch-hole camera.",
+    "gap.scaffold.bottom": "dp between the content and the navigation bar. The one that differs most per device.",
+    "gap.scaffold.top": "dp between the content and the top of the screen.",
+    "gap.strip.top": "dp above the title bar.",
+    "gap.strip.card": "dp between the title bar and the first card under it.",
+    "_note": "These reach the WHOLE app, not just Scores — Home, Metronome, Tuner, Audio, MIDI, Meters all use the same edges. Change one at a time. Aim them per device with the usual prefixes, e.g. ios.land.inset.top.fixed or android.compact.gap.scaffold.bottom."
+  },
+  "_keys_practice_hubs": {
+    "mh.face.minH / mh.face.maxH": "dp - the metronome face in portrait. Default 180-220.",
+    "mh.face.land.h": "dp - the metronome face in landscape. Default 148.",
+    "mh.row.h / mh.row.land.h": "dp - the control rows. Default 56 / 50.",
+    "mh.start.h": "dp - the START button. Default 72.",
+    "mh.presets.h": "dp - the presets row. Default 92.",
+    "th.dial.h": "dp - the tuner dial. Default 330.",
+    "th.view.h": "dp - the tuner readout. Default 360.",
+    "th.out.h": "dp - the tuner's output card. Default 96.",
+    "rd.pill.h": "dp - the beat pill over the page. Default 36."
+  },
+  "_what_still_needs_a_build": "Values move from here. STRUCTURE does not: a new control, a new screen, moving a piece somewhere it has never been, different words, a different order. When a change like that is wanted, it ships once with BOTH shapes behind a switch (as lib.tabs.inStrip did), and the choice is then instant like everything else."
 }
