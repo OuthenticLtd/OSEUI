@@ -2,21 +2,48 @@
   "_readme": "Layout values for OSE internal test builds. Empty = the app uses the layout it was built with. Add a key here only once a value is AGREED; for trying things out use tools/ui-tune.sh, which reaches the phone in about a second instead of waiting five minutes for this file's cache.",
   "_scoping": "A key may be narrowed: ios.* / android.*, compact.* / medium.* / expanded.* (window WIDTH: under 600 / 600-840 / over 840), port.* / land.*. Most specific wins, e.g. ios.expanded.land.pane.strip.h",
   "_keys_library": {
-    "lib.tabs.inStrip": "true/false — are the four section tabs in the title bar instead of a row under it? Default: yes on a short window (landscape), no otherwise.",
-    "lib.tabs.labels": "auto | on | off — words beside the glyphs in the title bar. auto = on when the window is wide enough.",
-    "lib.tabs.shortH": "dp — windows SHORTER than this move the tabs up. Default 560.",
-    "lib.tabs.labelsW": "dp — windows WIDER than this keep the words. Default 840.",
-    "lib.tabs.strip.minW": "dp — smallest the tab bar in the title may be. Default 304 with words, 184 without.",
-    "lib.tabs.strip.maxW": "dp — largest. Default 440 with words, 264 without."
+    "lib.tabs.inStrip": "true/false - are the four section tabs in the title bar instead of a row under it? Default: yes on a short window (landscape), no otherwise.",
+    "lib.tabs.labels": "auto | on | off - words beside the glyphs in the title bar. auto = on when the window is wide enough.",
+    "lib.tabs.shortH": "dp - windows SHORTER than this move the tabs up. Default 560.",
+    "lib.tabs.labelsW": "dp - windows WIDER than this keep the words. Default 840.",
+    "lib.tabs.strip.minW": "dp - smallest the tab bar in the title may be. Default 304 with words, 184 without.",
+    "lib.tabs.strip.maxW": "dp - largest. Default 440 with words, 264 without.",
+    "lib.tabs.h": "dp - height of the tab row when it is NOT in the title bar. Default 44.",
+    "lib.wideW": "dp - at this width the sidebar replaces the tabs. Default 1000.",
+    "lib.toolbarW": "dp - at this width search and filters share one line. Default 850.",
+    "lib.compactW": "dp - below this the rows and controls go tight. Default 700.",
+    "lib.narrowW": "dp - below this the narrowest phone layout. Default 420.",
+    "lib.sidebar.w": "dp - the sidebar. Default 206.",
+    "lib.ctl.h": "dp - filter chip / button height. Default 32 (36 when compact: lib.ctl.h.compact).",
+    "lib.search.h": "dp - the search field. Default 42.",
+    "lib.row.h": "dp - a score row. Default 92 (52 when compact: lib.row.h.compact).",
+    "lib.cover.w": "dp - the little page preview in a row, 46x64 (29x40 compact). Also lib.cover.h, lib.cover.w.compact, lib.cover.h.compact.",
+    "lib.listrow.h": "dp - a setlist / collection / composer row. Default 48 (40 compact).",
+    "lib.navrow.h": "dp - a navigation row. Default 80 (48 compact).",
+    "lib.rail.w": "dp - the A-Z strip down the right edge. Default 36.",
+    "lib.grid.target": "px - wanted cover-grid cell width. Default 176; lib.grid.target.few 210 for short libraries, lib.grid.target.narrow 150 on narrow windows.",
+    "lib.pad.h": "dp - the list's left padding. Default 16; lib.pad.end 14, lib.pad.b 16."
   },
   "_keys_practice_pane": {
-    "pane.strip.h": "dp, default 63", "pane.list.w": "dp, default 150", "pane.col.w": "dp, default 71",
-    "pane.tabs.land.h": "dp, default 48", "pane.tabs.port.h": "dp, default 32", "pane.wheel.w": "dp, default 64",
-    "pane.row.h": "dp, default 40", "pane.tools.rowH": "dp, default 49", "pane.tools.gap": "dp, default 4",
+    "pane.strip.h": "dp, default 63",
+    "pane.list.w": "dp, default 150",
+    "pane.col.w": "dp, default 71",
+    "pane.tabs.land.h": "dp, default 48",
+    "pane.tabs.port.h": "dp, default 32",
+    "pane.wheel.w": "dp, default 64",
+    "pane.row.h": "dp, default 40",
+    "pane.tools.rowH": "dp, default 49",
+    "pane.tools.gap": "dp, default 4",
     "pane.tools.perRow": "count, default 6"
   },
   "_example": {
     "land.lib.tabs.labels": "off",
     "compact.pane.strip.h": 56
-  }
+  },
+  "_keys_reader": {
+    "rd.rail.w": "dp - the reader's left tool rail in landscape. Default 62.",
+    "rd.bar.h": "dp - the reader's tool bar / right rail. Default 48.",
+    "rd.phoneW": "dp - below this smallest-side width the reader drops the title while annotating. Default 600."
+  },
+  "_not_tunable": "System insets (the notch, the navigation bar) are NOT keys. They are what the hardware says is unusable. The GAP between the content and the bar is an ordinary number and can be tuned; the inset itself cannot."
 }
