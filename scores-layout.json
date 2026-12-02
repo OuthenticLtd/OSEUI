@@ -69,5 +69,21 @@
     "th.out.h": "dp - the tuner's output card. Default 96.",
     "rd.pill.h": "dp - the beat pill over the page. Default 36."
   },
-  "_what_still_needs_a_build": "Values move from here. STRUCTURE does not: a new control, a new screen, moving a piece somewhere it has never been, different words, a different order. When a change like that is wanted, it ships once with BOTH shapes behind a switch (as lib.tabs.inStrip did), and the choice is then instant like everything else."
+  "_what_still_needs_a_build": "Values move from here, and now that includes the edges, the shared tokens, corners and glyph sizes. STRUCTURE still does not: a new control, a new screen, a piece going somewhere it has never been, different words, a different order. When one of those is wanted it ships once with BOTH shapes behind a switch (as lib.tabs.inStrip did) and the choice is instant from then on.",
+  "_keys_small_geometry": {
+    "sc.corner.<n>": "dp - EVERY corner in Scores currently rounded to <n>. The numbers in use are 1, 2, 3, 5, 6, 8, 10, 12, 14, 18, 20, 24. So sc.corner.12 = 16 squares off every 12 dp corner at once.",
+    "sc.corner.scale": "multiplier over all of them. 1.0 = as built. 0 = square corners everywhere.",
+    "sc.icon.<n>": "dp - every glyph in Scores currently drawn at <n> dp (14, 16, 18, 20, 22, 24, 30).",
+    "sc.icon.scale": "multiplier over all glyphs. 1.2 = every icon a fifth bigger.",
+    "_note": "Keyed by the VALUE, not by the place: 'the rounding is too tight' is about all of them, and a key per call site would be hundreds of entries. An exact key wins over the scale."
+  },
+  "_keys_tokens_whole_app": {
+    "sp.<name>": "dp - one of OSE's 59 shared dimensions, used by every module: sp.micro 2, sp.tight 4, sp.item 8, sp.group 12, sp.section 16, sp.knobSize 48, sp.buttonMinHeight 40, sp.topBarIconGlyph 25, sp.tabRowHeight 36, sp.sliderTrackHeight 4 and so on.",
+    "corner.<name>": "dp - the 9 shared radii: corner.cardCorner 14, corner.chipCorner 5, corner.buttonCorner 12, corner.pillCorner 22, corner.segmentCorner 6, corner.toggleCorner 8, corner.wheelSlotCorner 12, corner.hubCornerCollapsed 16, corner.hubCornerExpanded 20.",
+    "chrome.<field>": "dp - the shared bar heights: chrome.screenStrip (title bar), chrome.tabStrip, chrome.segmentedStrip, chrome.chip, chrome.dropdown, chrome.transport, chrome.cardHeader, chrome.keyboardLandscape.",
+    "chrome.<tier>.<field>": "the same per device class - tier is compact (short edge under 380 dp), standard (380-410) or spacious (411+). Tried before the plain key.",
+    "text.scale": "multiplies EVERY piece of text in OSE. 1.0 = as built.",
+    "text.letterScale": "multiplies letter spacing.",
+    "_note": "These are the whole app's, not Scores'. Moving sp.section moves Home, Metronome, Tuner, Audio, MIDI and Meters with it."
+  }
 }
